@@ -30,7 +30,7 @@ jobs:
       # see https://github.community/t/self-reference-an-action-for-testing/17891
       - uses: "./"
         env:
-          GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_ACCESS_TOKEN }}
         with:
           package_directory: 'tests/packages/some-package'
           repository_organization: 'symplify'
