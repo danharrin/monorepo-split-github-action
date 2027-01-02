@@ -10,7 +10,7 @@
         "phpstan/extension-installer": "^1.1",
         "symplify/phpstan-extensions": "^11.1",
         "symplify/phpstan-rules": "^11.1",
-        "symplify/easy-coding-standard": "^11.1"
+        "symplify/easy-coding-standard": "^13.4.3"
     },
     "autoload-dev": {
         "files": [
